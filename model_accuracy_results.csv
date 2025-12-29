@@ -1,0 +1,4 @@
+Model,Accuracy
+Logistic Regression,0.7608476286579213
+Random Forest,0.5267406659939455
+SVM,0.47578203834510596

@@ -1,0 +1,4 @@
+Model,MSE
+Linear Regression,1.1214474857789931
+Random Forest Regressor,5215.118636159002
+SVR,13513.224744396928
